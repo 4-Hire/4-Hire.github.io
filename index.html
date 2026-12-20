@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayman Karimi (4-Hire) — Dark Magician Duelist Portfolio</title>
+  <meta name="description" content="Ayman Karimi (akarimi · 1337 / 42 Network) — Yu-Gi-Oh! Dark Magician themed interactive developer portfolio." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <!-- Top Duel Disk Nav -->
+  <nav class="topbar">
+    <div class="brand">
+      <span class="emblem">42</span>
+      <div>
+        <div class="brand-name">AYMAN KARIMI</div>
+        <div class="brand-sub">akarimi · 4-Hire · 1337</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#battle-city">Battle City</a>
+      <a href="#deck">Main Deck</a>
+      <a href="#attributes">Attributes</a>
+      <a href="#journey">Common Core</a>
+      <a href="#contact">Summon</a>
+    </div>
+    <div class="hud-right">
+      <div class="lp-box" title="Duelist Life Points">
+        <span class="lp-lbl">LP</span>
+        <span class="lp-val" id="lpVal">8000</span>
+      </div>
+      <button class="sfx-btn" id="sfxBtn" title="Toggle arcane sound FX">🔇 SFX</button>
+    </div>
+  </nav>
+
+  <!-- Hero Arena -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="pill">✦ DARK MAGICIAN · 1337 / 42 NETWORK</div>
+        <h1>AYMAN <span>KARIMI</span></h1>
+        <p class="subtitle">
+          <strong>akarimi</strong> · 1337 Software Engineering Student · Focusing on
+          <strong>low-level C</strong>, <strong>algorithms</strong>, and <strong>clean memory management</strong>.
+        </p>
+
+        <div class="level-panel">
+          <div class="level-top">
+            <span>DUELIST LEVEL <strong>2.64</strong></span>
+            <span class="lvl-tag">MILESTONE 1 CLEARED · NEXT: PYTHON CIRCLE</span>
+          </div>
+          <div class="level-track"><div class="level-fill"></div></div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#deck">🃏 Inspect Main Deck</a>
+          <button class="btn arcane" id="drawBtn">⚡ Draw Random Card</button>
+          <a class="btn ghost" href="https://github.com/4-Hire" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+      <!-- Rotating Dark Magic Circle Emblem -->
+      <div class="hero-circle" aria-hidden="true">
+        <svg viewBox="0 0 260 260" class="magic-svg">
+          <defs>
+            <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff0a6"/>
+              <stop offset="50%" stop-color="#f2c14e"/>
+              <stop offset="100%" stop-color="#a86d14"/>
+            </linearGradient>
+          </defs>
+          <g class="spin-slow" transform-origin="130 130">
+            <circle cx="130" cy="130" r="118" fill="none" stroke="url(#gGold)" stroke-width="2.2" stroke-dasharray="12 6"/>
+            <circle cx="130" cy="130" r="102" fill="none" stroke="#c77dff" stroke-width="1.4" opacity="0.85"/>
+            <circle cx="130" cy="130" r="74" fill="none" stroke="url(#gGold)" stroke-width="1.8"/>
+            <polygon points="130,28 218,181 42,181" fill="none" stroke="url(#gGold)" stroke-width="1.6"/>
+            <polygon points="130,232 218,79 42,79" fill="none" stroke="#c77dff" stroke-width="1.6"/>
+          </g>
+          <g class="spin-rev" transform-origin="130 130">
+            <circle cx="130" cy="130" r="48" fill="none" stroke="#4fd1c5" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <polygon points="130,86 168,152 92,152" fill="none" stroke="url(#gGold)" stroke-width="1.3"/>
+          </g>
+          <circle cx="130" cy="130" r="28" fill="#140a29" stroke="url(#gGold)" stroke-width="2"/>
+          <text x="130" y="137" text-anchor="middle" fill="url(#gGold)" font-family="Georgia, serif" font-weight="bold" font-size="22">42</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Battle City Arc Right-to-Left Collection Reel -->
+  <section id="battle-city" class="section">
+    <div class="sec-head">
+      <div>
+        <h2>⚔️ Battle City Collection</h2>
+        <p>Cleared 42 Common Core Locator Cards — hover to pause, click any card to jump to it.</p>
+      </div>
+      <span class="chip-gold">4 / 4 CLEARED</span>
+    </div>
+    <div class="belt-frame">
+      <div class="belt-track" id="beltTrack"></div>
+    </div>
+  </section>
+
+  <!-- Main Deck: Interactive 3D Tilt & Flip Yu-Gi-Oh! Cards -->
+  <section id="deck" class="section">
+    <div class="sec-head">
+      <div>
+        <h2>🃏 42 Common Core — Main Deck</h2>
+        <p>Move your cursor (or touch) to tilt the holographic foil. <strong>Click any card to flip it</strong> and inspect stats &amp; repo link.</p>
+      </div>
+      <div class="deck-controls">
+        <button class="btn small" id="flipAllBtn">Flip All Cards</button>
+      </div>
+    </div>
+
+    <div class="card-grid" id="cardGrid"></div>
+  </section>
+
+  <!-- Deck Attributes (Tech Stack Orbs) -->
+  <section id="attributes" class="section">
+    <div class="sec-head">
+      <div>
+        <h2>✨ Deck Attributes — Tech Stack</h2>
+        <p>Core languages and tools in my deck.</p>
+      </div>
+    </div>
+
+    <div class="attr-panel">
+      <div class="orb-row" id="orbRow"></div>
+    </div>
+  </section>
+
+  <!-- 42 Common Core Progression -->
+  <section id="journey" class="section">
+    <div class="sec-head">
+      <div>
+        <h2>📜 Duelist Common Core Arc</h2>
+        <p>From the 1337 Piscine through Milestone 1 — leveling up toward the Python Circle.</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item done">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-meta">MILESTONE 0 · CLEARED</div>
+          <h3>Libft — Custom C Standard Library (100/100)</h3>
+          <p>Forged 43+ core memory, string, FD, and linked-list functions from scratch.</p>
+        </div>
+      </div>
+      <div class="tl-item done">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-meta">MILESTONE 1 · CLEARED</div>
+          <h3>ft_printf (100/100) &amp; get_next_line (125/100)</h3>
+          <p>Built custom formatted output and a line-by-line file reader supporting multiple open files at once.</p>
+        </div>
+      </div>
+      <div class="tl-item ace">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-meta">MILESTONE 1 BOSS · 125 / 100</div>
+          <h3>Push_swap — Black Chaos Ace (125/100)</h3>
+          <p>Built 4 sorting algorithms (<code>O(n²)</code>, <code>O(n√n)</code>, <code>O(n log n)</code>, and adaptive), benchmark metrics, and a sequence checker.</p>
+        </div>
+      </div>
+      <div class="tl-item next">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-meta">NEXT ARC · SUMMONING</div>
+          <h3>Python Circle &amp; Beyond (Level 2.64 → 3.00+)</h3>
+          <p>Moving from low-level C into Python, OOP, and higher-level software engineering at 1337.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Summon / Contact -->
+  <section id="contact" class="section">
+    <div class="contact-box">
+      <div class="pill">✦ SUMMON THE DUELIST</div>
+      <h2>Ready to Duel or Collaborate?</h2>
+      <p>Open to software engineering opportunities, 1337 / 42 peer collaborations, and low-level / algorithm projects.</p>
+      <div class="contact-links">
+        <a class="btn primary" href="https://github.com/4-Hire" target="_blank" rel="noopener">GitHub · 4-Hire ↗</a>
+        <a class="btn arcane" href="https://github.com/4-Hire/push-swap" target="_blank" rel="noopener">Ace Project · Push_swap ↗</a>
+        <span class="btn ghost disabled" title="Link coming soon">LinkedIn · Coming Soon</span>
+        <span class="btn ghost disabled" title="Link coming soon">Instagram · Coming Soon</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>✦ Crafted by <strong>Ayman Karimi</strong> (<code>akarimi</code> · 1337 / 42 Network) · Dark Magician Edition</span>
+  </footer>
+
+  <!-- Summon Flash Overlay -->
+  <div class="summon-flash" id="summonFlash" aria-hidden="true"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

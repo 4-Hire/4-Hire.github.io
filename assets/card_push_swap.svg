@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 386" width="264" height="386">
+  <defs>
+    <!-- Authentic Yu-Gi-Oh! Ritual Monster Over-Frame (Deep Chaos Blue-Violet) -->
+    <linearGradient id="outerMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c4252"/><stop offset="50%" stop-color="#1b1e29"/><stop offset="100%" stop-color="#2c3140"/>
+    </linearGradient>
+    <linearGradient id="ritualBody" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4e79b8"/>
+      <stop offset="40%" stop-color="#355894"/>
+      <stop offset="75%" stop-color="#4269a8"/>
+      <stop offset="100%" stop-color="#243d6b"/>
+    </linearGradient>
+    <linearGradient id="bevelGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0b8"/><stop offset="50%" stop-color="#d4a246"/><stop offset="100%" stop-color="#5e4010"/>
+    </linearGradient>
+    <linearGradient id="parchment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef1fa"/><stop offset="100%" stop-color="#d8dff0"/>
+    </linearGradient>
+    <radialGradient id="chaosBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#7b2cbf"/>
+      <stop offset="48%" stop-color="#24114a"/>
+      <stop offset="100%" stop-color="#070512"/>
+    </radialGradient>
+    <radialGradient id="orbDark" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#e4a6ff"/><stop offset="50%" stop-color="#7b2cbf"/><stop offset="100%" stop-color="#290845"/>
+    </radialGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b124d"/><stop offset="55%" stop-color="#140929"/><stop offset="100%" stop-color="#080412"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4b8"/><stop offset="50%" stop-color="#f2c14e"/><stop offset="100%" stop-color="#b57414"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffe7a3" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clipCard"><rect x="7" y="7" width="250" height="372" rx="4"/></clipPath>
+  </defs>
+
+  <!-- Metallic Outer Border -->
+  <rect x="1" y="1" width="262" height="384" rx="8" fill="url(#outerMetal)" stroke="#111318" stroke-width="1.5"/>
+  <g clip-path="url(#clipCard)">
+    <!-- Authentic Ritual Blue Textured Body -->
+    <rect x="7" y="7" width="250" height="372" fill="url(#ritualBody)"/>
+    <rect x="9" y="9" width="246" height="368" fill="none" stroke="#9ec5ff" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- OVER-FRAME Extended Art Backdrop (bleeds into top & sides like real OCG Over-Frame!) -->
+    <rect x="7" y="7" width="250" height="252" fill="url(#chaosBg)"/>
+    <!-- Rotating Dark Chaos Magic Circle behind the Magician -->
+    <g transform="translate(132, 146)" opacity="0.78">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+        <circle r="86" fill="none" stroke="url(#goldGlow)" stroke-width="1.6" stroke-dasharray="9 5"/>
+        <circle r="72" fill="none" stroke="#c77dff" stroke-width="1.2"/>
+        <polygon points="0,-72 62,36 -62,36" fill="none" stroke="url(#goldGlow)" stroke-width="1.3"/>
+        <polygon points="0,72 62,-36 -62,-36" fill="none" stroke="#4fd1c5" stroke-width="1.3"/>
+      </g>
+    </g>
+
+    <!-- Recessed Inner Art Frame (OVER-FRAME: monster breaks OVER this border!) -->
+    <rect x="22" y="64" width="220" height="190" fill="none" stroke="url(#bevelGold)" stroke-width="2.2" opacity="0.85"/>
+
+    <!-- Black Chaos, the Dark Chaos Magician (Over-Frame Bursting Figure!) -->
+    <g>
+      <!-- Chaos Lightning Arcs breaking over sides -->
+      <path d="M12 175 L46 150 L36 140 L76 112" fill="none" stroke="#c77dff" stroke-width="2.2" filter="url(#glow)"/>
+      <path d="M252 168 L216 142 L226 132 L188 108" fill="none" stroke="#4fd1c5" stroke-width="2.2" filter="url(#glow)"/>
+      <!-- Flowing Chaos Cape breaking past frame -->
+      <path d="M132 108 L44 256 L220 256 Z" fill="url(#robe)" stroke="#7b2cbf" stroke-width="1.5"/>
+      <!-- Armored Shoulders & Gold Trim -->
+      <path d="M74 166 L104 140 L160 140 L190 166 L176 206 L88 206 Z" fill="#1b0c36" stroke="url(#goldGlow)" stroke-width="2"/>
+      <polygon points="132,146 146,168 132,190 118,168" fill="#5a189a" stroke="#f2c14e" stroke-width="1.4"/>
+      <!-- Iconic Pointed Dark Chaos Wizard Helm (bursts ABOVE the art frame!) -->
+      <path d="M132 48 L104 122 L82 128 L108 138 L156 138 L182 128 L160 122 Z" fill="#180a30" stroke="url(#goldGlow)" stroke-width="2"/>
+      <path d="M132 54 L121 116 L143 116 Z" fill="#3c1570" opacity="0.8"/>
+      <!-- Glowing Eyes under Helm -->
+      <ellipse cx="122" cy="126" rx="4.5" ry="2" fill="#4fd1c5" filter="url(#glow)"/>
+      <ellipse cx="142" cy="126" rx="4.5" ry="2" fill="#4fd1c5" filter="url(#glow)"/>
+      <!-- Golden Chaos Staff breaking across right frame -->
+      <line x1="202" y1="68" x2="178" y2="252" stroke="url(#goldGlow)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="203" cy="68" r="11" fill="#240b47" stroke="url(#goldGlow)" stroke-width="2.2" filter="url(#glow)"/>
+      <circle cx="203" cy="68" r="5" fill="#4fd1c5">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Translucent Over-Frame Title Bar (sits cleanly over the extended art) -->
+    <rect x="15" y="15" width="234" height="27" fill="#120829" fill-opacity="0.78" stroke="url(#bevelGold)" stroke-width="1.6"/>
+    <text x="22" y="33" fill="#fff2b8" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="0.8">PUSH_SWAP</text>
+    <text x="128" y="32" fill="#c77dff" font-family="monospace" font-size="8.2" font-weight="bold">· BLACK CHAOS</text>
+    <!-- DARK Kanji Attribute Orb -->
+    <circle cx="235" cy="28.5" r="10.5" fill="url(#orbDark)" stroke="#ebd1ff" stroke-width="1.2"/>
+    <text x="235" y="33" text-anchor="middle" fill="#ffffff" font-family="serif" font-size="12" font-weight="bold">闇</text>
+
+    <!-- 8 Classic Ritual Level Stars -->
+    <g transform="translate(95, 47)">
+      <circle cx="0" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="0" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="19" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="19" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="38" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="38" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="57" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="57" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="76" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="76" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="95" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="95" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="114" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="114" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+      <circle cx="133" cy="6" r="5.5" fill="#d62828" stroke="#f7d046" stroke-width="0.9"/><text x="133" y="9" text-anchor="middle" fill="#ffe66d" font-size="8.5">★</text>
+    </g>
+
+    <!-- Score Ribbon -->
+    <rect x="148" y="230" width="88" height="17" rx="3" fill="#0d061f" stroke="#f2c14e" stroke-width="1.1"/>
+    <text x="192" y="242" text-anchor="middle" fill="#3ddc97" font-family="monospace" font-size="9.5" font-weight="bold">SCORE 125/100</text>
+
+    <text x="238" y="264" text-anchor="end" fill="#e6eeff" font-family="sans-serif" font-size="8" font-weight="bold">42CC-EN001</text>
+
+    <!-- Authentic Ritual Parchment Effect Box -->
+    <rect x="16" y="268" width="232" height="94" fill="url(#parchment)" stroke="#243a6e" stroke-width="2"/>
+    <rect x="18" y="270" width="228" height="90" fill="none" stroke="#85a6e0" stroke-width="0.8"/>
+    <text x="23" y="282" fill="#121c38" font-family="Georgia, serif" font-size="9.2" font-weight="bold">[SPELLCASTER / RITUAL / EFFECT]</text>
+    <text x="23" y="296" fill="#182138" font-family="Georgia, serif" font-size="9.1">Summons 4 sorting strategies: Selection</text>
+    <text x="23" y="308" fill="#182138" font-family="Georgia, serif" font-size="9.1">O(n²), Sliding Range O(n√n) w/ ft_sqrt,</text>
+    <text x="23" y="320" fill="#182138" font-family="Georgia, serif" font-size="9.1">Stack Quick Sort O(n log n), &amp; Adaptive</text>
+    <text x="23" y="332" fill="#182138" font-family="Georgia, serif" font-size="9.1">disorder router + --bench + checker.</text>
+    <line x1="23" y1="341" x2="241" y2="341" stroke="#243a6e" stroke-width="1"/>
+    <text x="241" y="355" text-anchor="end" fill="#101830" font-family="Georgia, serif" font-size="10.5" font-weight="bold">ATK / 2800   DEF / 2600</text>
+
+    <!-- Bottom Edition & Gold Stamp -->
+    <text x="16" y="373" fill="#e6eeff" font-family="monospace" font-size="7.5" font-weight="bold">OVER-FRAME · akarimi</text>
+    <rect x="238" y="366" width="10" height="10" fill="#f2c14e" stroke="#6e4b10" stroke-width="0.8"/>
+
+    <!-- Holographic Foil Sweep -->
+    <rect x="-120" y="0" width="90" height="386" fill="url(#foil)" transform="skewX(-20)">
+      <animate attributeName="x" from="-120" to="390" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

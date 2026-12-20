@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 386" width="264" height="386">
+  <defs>
+    <!-- Authentic Classic Yu-Gi-Oh! Spell Card Teal-Green Frame -->
+    <linearGradient id="outerMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a3f4a"/><stop offset="50%" stop-color="#1e2129"/><stop offset="100%" stop-color="#2c303a"/>
+    </linearGradient>
+    <linearGradient id="spellBody" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#26947c"/>
+      <stop offset="40%" stop-color="#197865"/>
+      <stop offset="75%" stop-color="#1f8570"/>
+      <stop offset="100%" stop-color="#12594b"/>
+    </linearGradient>
+    <linearGradient id="bevelGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8fff5"/><stop offset="50%" stop-color="#4fb39b"/><stop offset="100%" stop-color="#0e473b"/>
+    </linearGradient>
+    <linearGradient id="parchment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef5e6"/><stop offset="100%" stop-color="#dbe8d1"/>
+    </linearGradient>
+    <radialGradient id="artBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#1a7360"/><stop offset="65%" stop-color="#0e292d"/><stop offset="100%" stop-color="#051014"/>
+    </radialGradient>
+    <radialGradient id="orbSpell" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#a8ffe6"/><stop offset="50%" stop-color="#179c78"/><stop offset="100%" stop-color="#094736"/>
+    </radialGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#b8ffe8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipCard"><rect x="7" y="7" width="250" height="372" rx="4"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="262" height="384" rx="8" fill="url(#outerMetal)" stroke="#111318" stroke-width="1.5"/>
+  <g clip-path="url(#clipCard)">
+    <rect x="7" y="7" width="250" height="372" fill="url(#spellBody)"/>
+    <rect x="9" y="9" width="246" height="368" fill="none" stroke="#7de3ca" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Authentic Spell Title Bar -->
+    <rect x="15" y="15" width="234" height="27" fill="#46b89e" fill-opacity="0.28" stroke="url(#bevelGold)" stroke-width="1.6"/>
+    <text x="23" y="33" fill="#f2fffb" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" letter-spacing="0.8">FT_PRINTF</text>
+    <circle cx="235" cy="28.5" r="10.5" fill="url(#orbSpell)" stroke="#d4fff2" stroke-width="1.2"/>
+    <text x="235" y="33" text-anchor="middle" fill="#ffffff" font-family="serif" font-size="12" font-weight="bold">魔</text>
+
+    <!-- Authentic Spell Subtype Line -->
+    <text x="244" y="56" text-anchor="end" fill="#092922" font-family="Georgia, serif" font-size="11" font-weight="bold">[ SPELL CARD ✦ ]</text>
+
+    <!-- Recessed Metallic Artwork Frame -->
+    <rect x="22" y="64" width="220" height="190" fill="#2a2d36" stroke="#0c4237" stroke-width="2.5"/>
+    <rect x="26" y="68" width="212" height="182" fill="url(#artBg)" stroke="#9be0cf" stroke-width="1.2"/>
+
+    <!-- Variadic Portal Art -->
+    <g transform="translate(132, 152)">
+      <g opacity="0.85">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+        <circle r="56" fill="none" stroke="#3ddc97" stroke-width="1.6" stroke-dasharray="8 4"/>
+        <circle r="40" fill="none" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="3 4"/>
+      </g>
+      <circle r="24" fill="#071f22" stroke="#3ddc97" stroke-width="1.8"/>
+      <text x="0" y="6" text-anchor="middle" fill="#fff0b8" font-family="monospace" font-size="17" font-weight="bold">...</text>
+    </g>
+    <g font-family="monospace" font-size="12" font-weight="bold">
+      <text x="38" y="96" fill="#9effd6">%s</text>
+      <text x="202" y="96" fill="#f2c14e">%d</text>
+      <text x="36" y="210" fill="#c77dff">%p</text>
+      <text x="198" y="210" fill="#4fd1c5">%x</text>
+      <text x="122" y="85" fill="#fff0b8">%c</text>
+    </g>
+
+    <!-- Score Badge -->
+    <rect x="148" y="228" width="86" height="17" rx="3" fill="#071f1d" stroke="#3ddc97" stroke-width="1"/>
+    <text x="191" y="240" text-anchor="middle" fill="#9effd6" font-family="monospace" font-size="9.5" font-weight="bold">SCORE 100/100</text>
+
+    <text x="238" y="264" text-anchor="end" fill="#092922" font-family="sans-serif" font-size="8" font-weight="bold">42CC-EN003</text>
+
+    <!-- Authentic Spell Parchment Box -->
+    <rect x="16" y="268" width="232" height="94" fill="url(#parchment)" stroke="#0f5446" stroke-width="2"/>
+    <rect x="18" y="270" width="228" height="90" fill="none" stroke="#75bfa9" stroke-width="0.8"/>
+    <text x="23" y="282" fill="#0b2e26" font-family="Georgia, serif" font-size="9.5" font-weight="bold">[VARIADIC / SPELL]</text>
+    <text x="23" y="296" fill="#132924" font-family="Georgia, serif" font-size="9.2">Re-implements C’s printf() from scratch</text>
+    <text x="23" y="308" fill="#132924" font-family="Georgia, serif" font-size="9.2">using &lt;stdarg.h&gt; (va_list, va_start,</text>
+    <text x="23" y="320" fill="#132924" font-family="Georgia, serif" font-size="9.2">va_arg, va_end). Handles c s p d i u x X %</text>
+    <text x="23" y="332" fill="#132924" font-family="Georgia, serif" font-size="9.2">and returns exact printed char count.</text>
+    <line x1="23" y1="341" x2="241" y2="341" stroke="#18594b" stroke-width="1"/>
+    <text x="241" y="355" text-anchor="end" fill="#0b2e26" font-family="Georgia, serif" font-size="10.5" font-weight="bold">SCORE: 100 / 100</text>
+
+    <text x="16" y="373" fill="#08241e" font-family="monospace" font-size="7.5" font-weight="bold">1st Edition · akarimi</text>
+    <rect x="238" y="366" width="10" height="10" fill="#f2c14e" stroke="#6e4b10" stroke-width="0.8"/>
+
+    <rect x="-120" y="0" width="90" height="386" fill="url(#foil)" transform="skewX(-20)">
+      <animate attributeName="x" from="-120" to="390" dur="6.8s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 386" width="264" height="386">
+  <defs>
+    <!-- Authentic Classic Yu-Gi-Oh! Normal Monster Tan-Gold Frame -->
+    <linearGradient id="outerMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a3f4a"/><stop offset="50%" stop-color="#1e2129"/><stop offset="100%" stop-color="#2c303a"/>
+    </linearGradient>
+    <linearGradient id="normalBody" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#d9b773"/>
+      <stop offset="40%" stop-color="#c29c53"/>
+      <stop offset="75%" stop-color="#cfa95f"/>
+      <stop offset="100%" stop-color="#a17d37"/>
+    </linearGradient>
+    <linearGradient id="bevelGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4cc"/><stop offset="50%" stop-color="#a88136"/><stop offset="100%" stop-color="#5c4212"/>
+    </linearGradient>
+    <linearGradient id="parchment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7edd2"/><stop offset="100%" stop-color="#e8d8ae"/>
+    </linearGradient>
+    <radialGradient id="artBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#6b4119"/><stop offset="65%" stop-color="#261609"/><stop offset="100%" stop-color="#0f0803"/>
+    </radialGradient>
+    <radialGradient id="orbEarth" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f7d69e"/><stop offset="50%" stop-color="#a86d24"/><stop offset="100%" stop-color="#452707"/>
+    </radialGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff0c2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipCard"><rect x="7" y="7" width="250" height="372" rx="4"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="262" height="384" rx="8" fill="url(#outerMetal)" stroke="#111318" stroke-width="1.5"/>
+  <g clip-path="url(#clipCard)">
+    <rect x="7" y="7" width="250" height="372" fill="url(#normalBody)"/>
+    <rect x="9" y="9" width="246" height="368" fill="none" stroke="#fff0c2" stroke-opacity="0.5" stroke-width="1"/>
+
+    <!-- Authentic Normal Title Bar -->
+    <rect x="15" y="15" width="234" height="27" fill="#e6c884" fill-opacity="0.38" stroke="url(#bevelGold)" stroke-width="1.6"/>
+    <text x="23" y="33" fill="#1c1205" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="bold" letter-spacing="1">LIBFT</text>
+    <circle cx="235" cy="28.5" r="10.5" fill="url(#orbEarth)" stroke="#ffe5b5" stroke-width="1.2"/>
+    <text x="235" y="33" text-anchor="middle" fill="#ffffff" font-family="serif" font-size="12" font-weight="bold">地</text>
+
+    <!-- 4 Classic Level Stars -->
+    <g transform="translate(171, 47)">
+      <circle cx="0" cy="6" r="6" fill="#d62828" stroke="#f7d046" stroke-width="1"/><text x="0" y="9.5" text-anchor="middle" fill="#ffe66d" font-size="9">★</text>
+      <circle cx="19" cy="6" r="6" fill="#d62828" stroke="#f7d046" stroke-width="1"/><text x="19" y="9.5" text-anchor="middle" fill="#ffe66d" font-size="9">★</text>
+      <circle cx="38" cy="6" r="6" fill="#d62828" stroke="#f7d046" stroke-width="1"/><text x="38" y="9.5" text-anchor="middle" fill="#ffe66d" font-size="9">★</text>
+      <circle cx="57" cy="6" r="6" fill="#d62828" stroke="#f7d046" stroke-width="1"/><text x="57" y="9.5" text-anchor="middle" fill="#ffe66d" font-size="9">★</text>
+    </g>
+
+    <!-- Recessed Metallic Artwork Frame -->
+    <rect x="22" y="64" width="220" height="190" fill="#2a2d36" stroke="#664b1c" stroke-width="2.5"/>
+    <rect x="26" y="68" width="212" height="182" fill="url(#artBg)" stroke="#e0c894" stroke-width="1.2"/>
+
+    <!-- Spellbook & Linked List Art -->
+    <g transform="translate(70, 86)">
+      <rect x="0" y="0" width="124" height="78" rx="5" fill="#1e1107" stroke="#e5a93c" stroke-width="1.8"/>
+      <line x1="62" y1="5" x2="62" y2="73" stroke="#e5a93c" stroke-opacity="0.5" stroke-width="1.2"/>
+      <text x="31" y="27" text-anchor="middle" fill="#ffe699" font-family="monospace" font-size="9.5" font-weight="bold">ft_split</text>
+      <text x="31" y="44" text-anchor="middle" fill="#d9b77c" font-family="monospace" font-size="9">ft_atoi</text>
+      <text x="31" y="61" text-anchor="middle" fill="#d9b77c" font-family="monospace" font-size="9">ft_memcpy</text>
+      <text x="93" y="27" text-anchor="middle" fill="#ffe699" font-family="monospace" font-size="9.5" font-weight="bold">t_list</text>
+      <text x="93" y="44" text-anchor="middle" fill="#d9b77c" font-family="monospace" font-size="9">ft_itoa</text>
+      <text x="93" y="61" text-anchor="middle" fill="#d9b77c" font-family="monospace" font-size="9">ft_calloc</text>
+    </g>
+    <g transform="translate(38, 182)" font-family="monospace" font-size="9">
+      <rect x="0" y="0" width="46" height="22" rx="4" fill="#211308" stroke="#e5a93c" stroke-width="1.2"/>
+      <text x="23" y="14" text-anchor="middle" fill="#fff0b8">node 1</text>
+      <line x1="46" y1="11" x2="68" y2="11" stroke="#e5a93c" stroke-width="1.4"/>
+      <rect x="68" y="0" width="46" height="22" rx="4" fill="#211308" stroke="#e5a93c" stroke-width="1.2"/>
+      <text x="91" y="14" text-anchor="middle" fill="#fff0b8">node 2</text>
+      <line x1="114" y1="11" x2="136" y2="11" stroke="#e5a93c" stroke-width="1.4"/>
+      <rect x="136" y="0" width="48" height="22" rx="4" fill="#211308" stroke="#c77dff" stroke-width="1.2"/>
+      <text x="160" y="14" text-anchor="middle" fill="#e0c3ff">NULL</text>
+    </g>
+
+    <!-- Score Badge -->
+    <rect x="148" y="228" width="86" height="17" rx="3" fill="#1c1108" stroke="#f2c14e" stroke-width="1"/>
+    <text x="191" y="240" text-anchor="middle" fill="#ffe699" font-family="monospace" font-size="9.5" font-weight="bold">SCORE 100/100</text>
+
+    <text x="238" y="264" text-anchor="end" fill="#2b1e0a" font-family="sans-serif" font-size="8" font-weight="bold">42CC-EN004</text>
+
+    <!-- Authentic Normal Parchment Box (Classic Italic Lore!) -->
+    <rect x="16" y="268" width="232" height="94" fill="url(#parchment)" stroke="#75551a" stroke-width="2"/>
+    <rect x="18" y="270" width="228" height="90" fill="none" stroke="#d4b370" stroke-width="0.8"/>
+    <text x="23" y="282" fill="#1c1205" font-family="Georgia, serif" font-size="9.5" font-weight="bold">[CORE LIBRARY / C]</text>
+    <text x="23" y="296" fill="#291c0b" font-family="Georgia, serif" font-style="italic" font-size="9.2">An ancient custom C standard library</text>
+    <text x="23" y="308" fill="#291c0b" font-family="Georgia, serif" font-style="italic" font-size="9.2">forged from scratch: memory, strings,</text>
+    <text x="23" y="320" fill="#291c0b" font-family="Georgia, serif" font-style="italic" font-size="9.2">FD output, and linked lists that power</text>
+    <text x="23" y="332" fill="#291c0b" font-family="Georgia, serif" font-style="italic" font-size="9.2">every spell cast in the 42 Common Core.</text>
+    <line x1="23" y1="341" x2="241" y2="341" stroke="#473210" stroke-width="1"/>
+    <text x="241" y="355" text-anchor="end" fill="#1c1205" font-family="Georgia, serif" font-size="10.5" font-weight="bold">ATK / 1900   DEF / 2000</text>
+
+    <text x="16" y="373" fill="#2e200a" font-family="monospace" font-size="7.5" font-weight="bold">1st Edition · akarimi</text>
+    <rect x="238" y="366" width="10" height="10" fill="#f2c14e" stroke="#6e4b10" stroke-width="0.8"/>
+
+    <rect x="-120" y="0" width="90" height="386" fill="url(#foil)" transform="skewX(-20)">
+      <animate attributeName="x" from="-120" to="390" dur="7.2s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
